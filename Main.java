@@ -1,29 +1,28 @@
-package com.jre;
+package com.jvm;
 import java.util.*;
-
 public class Main {
 	public static void main(String[] args) {
-		Set<String>lhs=new LinkedHashSet<>();
-		lhs.add("Java");
-		lhs.add("Python");
-		lhs.add("C");
-		lhs.add("Java");
-		
+		Set<Integer>ts=new TreeSet<>();
+		ts.add(10);
+		ts.add(50);
+		ts.add(40);
+		ts.add(20);
 		
 		//1.Iterator
-		Iterator<String>i=lhs.iterator();
+		Iterator<Integer>i=ts.iterator();
 		System.out.println("Iterator:");
 		while(i.hasNext()) {
 			System.out.println(i.next());
 		}
 		
-		//2.For-Each Loop
-		for(String s : lhs) {
-			System.out.println(lhs);
+		
+		//2.For Each Loop
+		System.out.println("For Each");{
+			for(Integer x : ts) {
+				System.out.println(x);
+			}
 		}
 		
-	
-	    
 	}
 
 }
