@@ -1,62 +1,35 @@
-package method_types;
+package com.jbk;
+import java.util.*;
 
 public class MainClass {
-	public static void main(String args[]) {
-		Method_Question obj = new Method_Question();
+	public static void main(String[] args) {
+		List<Integer>ll=new LinkedList<>();
+		ll.add(10);
+		ll.add(20);
+		ll.add(30);
+		ll.addLast(40);
 		
 		
-		// Type 1 : No Argument,No Return Value
-		System.out.println("=== Type 1 ===");
-		obj.checkEvenOdd();
-		obj.PrintNumber();
-		obj.multiplication();
+		//1.Iterator
+		Iterator<Integer>i=ll.iterator();
+		System.out.println("Iterator");
+		while(i.hasNext()) {
+			System.out.println(i.next());
+		}
 		
 		
-		
-		//Type 2 : Argument, No Return Value
-		System.out.println("\n=== Type 2 ===");
-		obj.checkNumber(-5);
-		obj.factorial(5);
-		
+		//2.For -Each Loop
+		for(Integer x:ll) {
+			System.out.println(x);
+		}
 		
 		
-		//Type 3: No Argument ,with Return value
-		System.out.println("\n===== Type 3");
-		int addResult = obj.addition();
-		System.out.println("Addition: "+ addResult);
-		
-		int squareResult=obj.square();
-		System.out.println("Square: "+squareResult);
-		
-		System.out.println("Number: "+obj.getNumber());
-		
-		
-		
-		//Type 4 : Argument,With Return Value;
-	    System.out.println("\n==== Type 4");
-	    int maxResult = obj.maximum(10, 20);
-	    System.out.println("Maximum: "+maxResult);
-	    
-	    int sumResult = obj.sum(10);
-	    System.out.println("Sum: "+sumResult);
-	    
-	    long factResult = obj.calculateFactorial(5);
-	    
-	    if(factResult == -1) {
-	    	System.out.println("Invalid Factorial Input");
-	    }else {
-	    	System.out.println("Factorial: "+ factResult);
-	    }
-	    
-	    boolean result = obj.isPalindrome(121);
-	    System.out.println("Palindrome: "+ result);
-	
-		
-	    int areaResult = obj.area(10,5);
-	    System.out.println("Rectangle Area: "+ areaResult);
-		
-		
-		
+		//3.ListIterator
+		System.out.println("ListIterator");
+		ListIterator<Integer>li=ll.listIterator();
+		while(li.hasNext()) {
+			System.out.println(li.next());
+		}
 	}
 
 }
