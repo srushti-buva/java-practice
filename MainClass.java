@@ -1,20 +1,15 @@
-package com.jba;
-
-
-
-	public class MainClass {
+package com.jre;
+public class MainClass {
 
 		public static void main(String[] args) throws Exception {
 			Student std = new Student();
 //			std.insertData();
 //			std.updateData();
 //			std.deleteData();
-//			std.getSingleData();
+//			std .getSingleData();
 //			std.getAllData();
-
-//			std.createTable();
+			
 		}
-
+		
 	}
-
 
