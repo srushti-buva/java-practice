@@ -1,10 +1,12 @@
-package com.java.methods4;
+package com.jbk;
 
 public class MainClass {
 	public static void main(String[] args) {
-		Demo d = new Demo();
-		boolean result = d.isEven(10);
-		System.out.println(result);
+		BankAccount b = new BankAccount();
+		System.out.println("Initial Balance: "+b.getBalance());
+		b.deposit(500);
+		b.withdraw(200);
+		System.out.println("Final Balance: "+b.getBalance());
 	}
 
 }
