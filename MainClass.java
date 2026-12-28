@@ -1,15 +1,10 @@
-package com.jre;
-public class MainClass {
+package com.java.methods4;
 
-		public static void main(String[] args) throws Exception {
-			Student std = new Student();
-//			std.insertData();
-//			std.updateData();
-//			std.deleteData();
-//			std .getSingleData();
-//			std.getAllData();
-			
-		}
-		
+public class MainClass {
+	public static void main(String[] args) {
+		Demo d = new Demo();
+		boolean result = d.isEven(10);
+		System.out.println(result);
 	}
 
+}
