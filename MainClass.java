@@ -1,12 +1,16 @@
-package com.jbk;
+package com.jdk;
 
 public class MainClass {
 	public static void main(String[] args) {
-		BankAccount b = new BankAccount();
-		System.out.println("Initial Balance: "+b.getBalance());
-		b.deposit(500);
-		b.withdraw(200);
-		System.out.println("Final Balance: "+b.getBalance());
+		Car c = new Car();
+		
+		//Setting values 
+		c.setBrand("BMW");
+		c.setPrice(500000);
+		
+		//Getting Values
+		System.out.println("Car Brand is : "+c.getBrand());
+		System.out.println("Car Price is : "+c.getPrice());
 	}
 
 }
