@@ -6,7 +6,7 @@ public class Even_Number {
 			for(int j = 1; j<=10;j++) {
 				int num=(i-1)*10+j;
 				if(num % 2== 0) {
-					System.out.print(num +"");
+					System.out.print(num +" ");
 				}else {
 					continue;
 				}
